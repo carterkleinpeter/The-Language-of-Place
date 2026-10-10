@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.sites-runtime/
+.pnpm-store/
+.cache/
+coverage/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+credentials.json
+.DS_Store

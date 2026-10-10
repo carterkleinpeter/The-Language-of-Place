@@ -1,0 +1,518 @@
+[
+  {
+    "filename": "IMG_0253.jpeg",
+    "slug": "img-0253",
+    "width": 3024,
+    "height": 4032,
+    "date": "2025-09-04",
+    "title": "Reading the city in motion",
+    "location": "Seville, near the Teatro Lope de Vega / Casino de la Exposición",
+    "confidence": "High for Seville and the named destinations; approximate camera position",
+    "caption": "A passing city bus crosses a stack of signs for Seville’s theatre, railway station and bus station.",
+    "alt": "Red city bus beneath trees, beside yellow station signs, a magenta Lope de Vega theatre sign and an ornate streetlamp in Seville.",
+    "context": "The signs name three different parts of Seville’s public life: the Lope de Vega theatre, Santa Justa railway station and Prado de San Sebastián bus station. The theatre belongs to the former Seville Pavilion built for the 1929 Ibero-American Exposition; its connected casino appears in the companion photograph. Santa Justa is documented by Spain’s rail infrastructure manager Adif, while TUSSAM operates the Prado bus station. In this photograph, transport pictograms, contrasting colors and arrows condense those destinations into a quick visual reading as a red bus passes behind them.",
+    "visibleText": [
+      [
+        "teatro Lope de Vega",
+        "Lope de Vega theatre"
+      ],
+      [
+        "estación Santa Justa",
+        "Santa Justa station"
+      ],
+      [
+        "estación Prado San Sebastián",
+        "Prado San Sebastián station"
+      ],
+      [
+        "#MuéveteporSevilla",
+        "#MoveAroundSeville"
+      ]
+    ],
+    "caveat": "The destination labels are clearly legible. The exact signpost position and bus route are not independently established; 514 is visible on the vehicle but should not be presented as its route number. The supplied photograph documents the signs at capture time, not current journey instructions.",
+    "sources": [
+      [
+        "ICAS — Teatro Lope de Vega",
+        "https://icas.sevilla.org/espacios/teatro-lope-de-vega"
+      ],
+      [
+        "Adif — Sevilla Santa Justa",
+        "https://www.adif.es/w/51003-sevilla-sta.-justa"
+      ],
+      [
+        "TUSSAM — 2022 sustainability report, Prado bus station",
+        "https://www.tussam.es/sites/default/files/2024-07/Informe_sostenibilidad_2022.pdf"
+      ]
+    ],
+    "chapter": "direction"
+  },
+  {
+    "filename": "IMG_0254.jpeg",
+    "slug": "img-0254",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-09-04",
+    "title": "Arrows beneath the canopy",
+    "location": "Casino de la Exposición / Glorieta de San Diego area, Seville",
+    "confidence": "High for Seville, the destination labels and Casino de la Exposición; exact signpost coordinates unverified",
+    "caption": "Hospital, plaza and park share one signpost, with the dome of the Casino de la Exposición behind it.",
+    "alt": "Stacked signs for Hospital Virgen del Rocío, Plaza de España and María Luisa Park below a tree canopy, with the decorated Casino de la Exposición dome beyond.",
+    "context": "The decorated dome behind the signpost belongs to the Casino de la Exposición, the former festival hall of the Seville Pavilion. Together with the adjoining theatre, it formed part of the 1929 Ibero-American Exposition. The signs point toward a hospital, Plaza de España and María Luisa Park. The park began as private gardens donated to Seville in 1893; the exposition later added its landmark plazas. Here, repeated roundabout symbols and large arrows sit against foliage and an ornamental skyline, bringing everyday navigation into the same frame as the city’s exposition heritage.",
+    "visibleText": [
+      [
+        "hospital Virgen del Rocío",
+        "Virgen del Rocío hospital"
+      ],
+      [
+        "Plaza de España",
+        "Spain Square"
+      ],
+      [
+        "parque María Luisa",
+        "María Luisa Park"
+      ]
+    ],
+    "caveat": "The hospital and Plaza de España are destinations on the signs, not buildings shown in this photograph. The dome is the Casino de la Exposición, not the Plaza de España. Color and pictogram descriptions are visual observations, not claims about a citywide sign standard.",
+    "sources": [
+      [
+        "Junta de Andalucía — architectural legacy of the 1929 Exposition",
+        "https://www.juntadeandalucia.es/organismos/culturapatrimoniohistoricoydeporte/areas/cultura/archivos/archivos-consejeria/archivo-historico-provincial-sevilla/ahps-recomienda/paginas/documento-ahps-may-2020.html"
+      ],
+      [
+        "Visita Sevilla — María Luisa Park",
+        "https://visitasevilla.es/en/maria-luisa-park/"
+      ],
+      [
+        "ICAS — Teatro Lope de Vega and the Seville Pavilion",
+        "https://icas.sevilla.org/espacios/teatro-lope-de-vega"
+      ]
+    ],
+    "chapter": "direction"
+  },
+  {
+    "filename": "IMG_0532.jpeg",
+    "slug": "img-0532",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-09-15",
+    "title": "Six clocks on Sierpes",
+    "location": "El Cronómetro, Calle Sierpes 19, Seville",
+    "confidence": "High — business name, street number and distinctive clock display match official records",
+    "caption": "El Cronómetro’s six-clock display turns a watch shop’s trade into its street identity.",
+    "alt": "Ornate wooden Longines sign with six clock faces above El Cronómetro’s blue-and-yellow ceramic storefront, beside a narrow street in Seville.",
+    "context": "This is El Cronómetro on Calle Sierpes, a Seville watchmaking and jewelry business founded in 1901 and associated with the Sanchís family. Its own history records that the façade originally had one clock and later acquired six. The photograph shows that distinctive arrangement beneath the Longines name, above ceramic lettering that advertises watchmaking and repairs in Spanish and French. Script lettering, Roman numerals, carved ornament and blue-and-yellow tile work give the shop several ways to announce the same specialty. The visible number 19 agrees with the company’s published address.",
+    "visibleText": [
+      [
+        "Longines",
+        "Longines — watch brand"
+      ],
+      [
+        "EL CRONOMETRO",
+        "The Chronometer — business name"
+      ],
+      [
+        "GRAN RELOJERIA",
+        "Grand watch shop / watchmaking establishment"
+      ],
+      [
+        "TALLER DE REPARACIONES",
+        "Repair workshop"
+      ],
+      [
+        "ATELIER DE REPARATIONS",
+        "Repair workshop — French"
+      ],
+      [
+        "[EL] MEJOR RELOJ",
+        "The best watch — left edge partly cropped"
+      ],
+      [
+        "19",
+        "Street number 19"
+      ]
+    ],
+    "caveat": "The exact manufacture date and material of the photographed clock surround have not been verified. Do not assume every visible fitting survives from 1901, or that the clocks represent different time zones.",
+    "sources": [
+      [
+        "El Cronómetro — company history",
+        "https://elcronometro.com/en/history/"
+      ],
+      [
+        "El Cronómetro — official store addresses",
+        "https://elcronometro.com/tiendas/"
+      ]
+    ],
+    "chapter": "commerce"
+  },
+  {
+    "filename": "IMG_0851.jpeg",
+    "slug": "img-0851",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-09-29",
+    "title": "One corner, several histories",
+    "location": "Calle Córdoba at Lineros / Plaza Jesús de la Pasión, Seville",
+    "confidence": "High — current and historic street plaques plus the documented devotional panel identify the corner",
+    "caption": "Street names and a ceramic image of the Virgen del Rosario share a shaded corner in Seville.",
+    "alt": "Yellow-and-white corner building with iron balconies, a Córdoba street label, an Antigua calle de Alcuceros tile plaque and a large ceramic image of the Virgin Mary.",
+    "context": "The word Córdoba names this street in Seville. Beside it, a ceramic plaque preserves the earlier name, Alcuceros. The Retablo Cerámico inventory attributes that historic-name panel to the Montalván factory and dates it to the 1950s, based on specialist testimony. The larger devotional panel depicts the crowned Virgen del Rosario of Monte-Sión. The brotherhood identifies its painter as Emilio Sánchez Palacios and its date as 2006. Present-day location, remembered street name and religious devotion occupy the same façade, with each message carried by a different style of ceramic lettering or imagery.",
+    "visibleText": [
+      [
+        "CORDOBA",
+        "Córdoba — the current street name"
+      ],
+      [
+        "ANTIGUA CALLE DE ALCUCEROS",
+        "Former Alcuceros Street"
+      ],
+      [
+        "ROSARIO CORONADA",
+        "Crowned [Virgin of the] Rosary"
+      ]
+    ],
+    "caveat": "The photograph was taken in Seville, not Córdoba city. The street-plaque date is an inventory attribution rather than a date inscribed on the plaque. The smaller devotional inscription is not transcribed in full because the photograph does not make every word sufficiently clear.",
+    "sources": [
+      [
+        "Hermandad de Monte-Sión — ceramics inventory, Calle Córdoba panel",
+        "https://hermandaddemontesion.com/ceramicas"
+      ],
+      [
+        "Retablo Cerámico — Alcuceros street plaque, inventory 00961",
+        "https://retabloceramico.org/obras/00961/"
+      ],
+      [
+        "Junta de Andalucía Cartoteca — historic map identifying Alcuceros as present-day Córdoba",
+        "https://ws205.juntadeandalucia.es/institutodeestadisticaycartografia/cartoteca/mapa/ieca1988154239"
+      ]
+    ],
+    "chapter": "memory"
+  },
+  {
+    "filename": "IMG_0853.jpeg",
+    "slug": "img-0853",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-09-29",
+    "title": "A contemporary sign inside an older city",
+    "location": "Pepe Pinreles, Edificio La Adriática, Avenida de la Constitución 2, Seville",
+    "confidence": "High: shop name is visible; the shop and historic building share an officially documented address.",
+    "caption": "Pepe Pinreles sits beneath the ceramic patterns, carved arch and timber balcony of La Adriática in central Seville.",
+    "alt": "Upward view of a Pepe Pinreles sock shop entrance, with a white foot logo beneath an ornate white arch, patterned ceramic tiles and a dark timber balcony.",
+    "context": "The readable shop name connects this doorway to Pepe Pinreles's official branch at Avenida de la Constitución 2. Seville's tourism office identifies La Adriática at that address as a work by José Espiau, completed in 1922, combining Islamic-inspired, Plateresque and regionalist elements. The photograph makes that layering tangible: dense geometric tiles and carved ornament frame a crisp contemporary foot-shaped logo. The storefront is a useful example of how everyday retail participates in a historic streetscape. Its modern lettering adds another period to the building's visual vocabulary.",
+    "visibleText": [
+      [
+        "PEPE PINRELES",
+        "Pepe Pinreles — the shop's brand name"
+      ]
+    ],
+    "caveat": "The street number is outside the frame; the address is established by matching the readable business name, official store listing and documented building address. The image alone does not date individual decorative details.",
+    "sources": [
+      [
+        "Pepe Pinreles — official store directory",
+        "https://pepepinreles.com/content/nuestras-tiendas"
+      ],
+      [
+        "Visita Sevilla — La Adriática and the avenue",
+        "https://visitasevilla.es/una-avenida-repleta-de-tesoros/"
+      ],
+      [
+        "Visita Sevilla — Regionalism route, building address and dates",
+        "https://visitasevilla.es/materiales/regionalismo-triptico.pdf"
+      ]
+    ],
+    "chapter": "commerce"
+  },
+  {
+    "filename": "IMG_0910.jpeg",
+    "slug": "img-0910",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-10-03",
+    "title": "A procession announced on paper",
+    "location": "Poster for the Hermandad de la Paz procession, El Porvenir, Seville; photographed wall unconfirmed",
+    "confidence": "High for the depicted image, organizer and advertised event; the precise posting location is unknown.",
+    "caption": "A taped poster announces the September 19, 2025 procession of Nuestra Señora del Prado through Seville's El Porvenir neighborhood.",
+    "alt": "Wrinkled paper poster taped to a pale wall, showing a blue-toned Virgin and Child above large text announcing Nuestra Señora del Prado and a procession on September 19, 2025 at 20:45.",
+    "context": "This is a neighborhood event notice for Nuestra Señora del Prado, connected to Seville's Hermandad de la Paz. The brotherhood's announcement confirms a September 19, 2025 procession through El Porvenir and the distribution of participation slips at San Salvador 1. Its description of the sculpture dates the polychrome wooden Virgin and Child to 1577–1578, while treating the sculptor's identity as an attribution. In the photograph, devotional imagery shares the page with oversized practical information. Tape, creases and exposed paper edges show how an established religious tradition enters ordinary street communication.",
+    "visibleText": [
+      [
+        "NTRA. SEÑORA DEL PRADO",
+        "Our Lady of the Prado"
+      ],
+      [
+        "SALIDA PROCESIONAL",
+        "Processional departure"
+      ],
+      [
+        "19SEP25 · 20:45",
+        "September 19, 2025 · 8:45 p.m."
+      ],
+      [
+        "Reparto de papeletas c/ San Salvador 1: Del 15 al 17 en horario de 18:30 a 21:30",
+        "Participation slips available at 1 San Salvador Street, September 15–17, from 6:30 to 9:30 p.m."
+      ]
+    ],
+    "caveat": "The poster reads 20:45; the organizer's September 15 web announcement instead says 20:30. The photograph's printed time is preserved, and the discrepancy is unresolved. Supplied file metadata dates the photograph October 3, 2025, after the advertised event. The sculpture is attributed primarily to Jerónimo Hernández, with Juan Bautista Vázquez the Elder also proposed; authorship is not certain.",
+    "sources": [
+      [
+        "Hermandad de la Paz — 2025 procession announcement",
+        "https://www.hermandaddelapaz.org/procesion-de-la-virgen-del-prado/"
+      ],
+      [
+        "Hermandad de la Paz — Nuestra Señora del Prado",
+        "https://www.hermandaddelapaz.org/nuestra-senora-del-prado-2/"
+      ]
+    ],
+    "chapter": "memory"
+  },
+  {
+    "filename": "IMG_0931.jpeg",
+    "slug": "img-0931",
+    "width": 3024,
+    "height": 4032,
+    "date": "2025-10-04",
+    "title": "Low battery, instantly understood",
+    "location": "Spain; building, city and machine operator unconfirmed",
+    "confidence": "High for the machine's advertised function and visible wording; insufficient evidence for an exact location or operator.",
+    "caption": "A yellow vending machine advertises portable batteries through an oversized low-battery icon, direct Spanish instructions and a bilingual collection label.",
+    "alt": "Bright yellow electronics vending machine beside a snack machine, decorated with a nearly empty battery, exclamation mark, arrows and the Spanish words Compra un powerbank.",
+    "context": "A nearly empty battery and exclamation mark communicate the problem before the words offer a purchase. The cabinet visibly contains packaged electronic accessories, and its Spanish instruction borrows the English term powerbank. FundéuRAE describes batería externa and cargador portátil as established Spanish alternatives for this device. Here the borrowed word sits alongside a bilingual collection label, making language mixing part of an ordinary transaction. The photograph supports a reading of urgency through yellow, black, red and directional arrows; it does not establish which company operated the machine or where it stood.",
+    "visibleText": [
+      [
+        "COMPRA UN POWERBANK",
+        "Buy a power bank"
+      ],
+      [
+        "Y CARGA TU MÓVIL ALLÍ DONDE ESTÉS.",
+        "And charge your phone wherever you are."
+      ],
+      [
+        "recoja aquí su producto",
+        "Pick up your product here"
+      ],
+      [
+        "pick up your product here",
+        "English collection instruction printed below the Spanish"
+      ]
+    ],
+    "caveat": "No readable venue or operator identifier appears in this view. A station or airport cannot be established from the indoor setting. The linguistic source explains the product term; it does not identify this machine.",
+    "sources": [
+      [
+        "FundéuRAE — Spanish alternatives to power bank",
+        "https://www.fundeu.es/recomendacion/power-bank/"
+      ]
+    ],
+    "chapter": "commerce"
+  },
+  {
+    "filename": "IMG_1478.jpeg",
+    "slug": "img-1478",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-10-16",
+    "title": "A beer emblem becomes a textile pattern",
+    "location": "Pepe Pinreles merchandise display, Spain; retail branch unconfirmed",
+    "confidence": "High for the brand and Gambrinus product design; the photograph does not establish the retail branch.",
+    "caption": "Officially licensed Cruzcampo socks repeat Gambrinus, beer glasses and bottles across a small retail display.",
+    "alt": "Close view of green, gray and blue Pepe Pinreles socks with Cruzcampo labels and repeated woven figures of Gambrinus holding a beer mug, alongside glass and bottle motifs.",
+    "context": "The labels identify Pepe Pinreles as an official licensee of Cruzcampo, while the manufacturer's catalog names the red-coated figure with a raised mug as Gambrinus. Its product photographs and listed color variations match the design shown here. Beer glasses and bottles appear on neighboring pairs, turning recognizable commercial imagery into repeating textile motifs. The display offers a compact study of how a brand travels across materials: a name printed vertically on card becomes a small woven character on fabric. The connection to place comes through the maker's explicit presentation of this collection as Andalusian imagery.",
+    "visibleText": [
+      [
+        "Cruzcampo",
+        "Cruzcampo — beer brand name"
+      ],
+      [
+        "PEPE PINRELES",
+        "Pepe Pinreles — sock brand name"
+      ],
+      [
+        "LICENCIATARIO OFICIAL",
+        "Official licensee"
+      ],
+      [
+        "BIG (41–46)",
+        "Large size range, European shoe sizes 41–46"
+      ]
+    ],
+    "caveat": "The product is identified independently of the shop location. The close crop cannot prove that this display is inside the Avenida de la Constitución branch shown in another photograph. The interpretation of regional identity reflects the maker's own positioning, not a claim that all local residents identify with the brand.",
+    "sources": [
+      [
+        "Pepe Pinreles — Cruzcampo Gambrinus product record",
+        "https://pepepinreles.com/calcetines-cruzcampo-gambrinus.html"
+      ]
+    ],
+    "chapter": "commerce"
+  },
+  {
+    "filename": "IMG_3057.jpeg",
+    "slug": "img-3057",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-11-17",
+    "title": "A welcome written in tile",
+    "location": "Mercado de Triana, Calle San Jorge 6, Seville",
+    "confidence": "High — the market is named in the photograph and confirmed by Seville's tourism authority.",
+    "caption": "Dark blue lettering welcomes visitors to Mercado de Triana beneath tiled roofs and a broad Seville sky.",
+    "alt": "An upward view of the Mercado de Triana entrance, with dark blue letters on white tiles between brick pillars, a weathered red canopy and clear blue sky.",
+    "context": "Mercado de Triana stands beside Plaza del Altozano, near the bridge connecting Triana with central Seville. The city's tourism authority dates the market to 1823 and its rebuilt premises to 2001. Beneath it are remains of Castillo de San Jorge, formerly used by the Inquisition. The photograph concentrates on the market's public face: a small welcome above an emphatic name, framed by a patterned border. Blue lettering, white tiles, brick and curved roof tiles make the entrance readable through both words and materials. The sign's age is not established by the market's longer history.",
+    "visibleText": [
+      [
+        "Bienvenidos al",
+        "Welcome to the"
+      ],
+      [
+        "Mercado de Triana",
+        "Triana Market"
+      ]
+    ],
+    "caveat": "The location is verified. The photograph does not establish when this particular tiled sign was made or who designed its lettering.",
+    "sources": [
+      [
+        "Seville Tourism — Mercado de Triana",
+        "https://www.legacy.visitasevilla.es/mercados-tradicionales/mercado-de-triana"
+      ],
+      [
+        "Mercado de Triana — official historical dossier",
+        "https://mercadodetrianasevilla.com/wp-content/uploads/2018/05/DOSSIER_mercadodetriana.pdf"
+      ]
+    ],
+    "chapter": "memory"
+  },
+  {
+    "filename": "IMG_3227.jpeg",
+    "slug": "img-3227",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-11-20",
+    "title": "A footprint and a promise",
+    "location": "Pepe Pinreles shop counter, Spain; exact branch unconfirmed",
+    "confidence": "High for the brand and promotion text; the branch cannot be identified from this interior detail.",
+    "caption": "A footprint becomes a location pin above a circular discount sticker on a Pepe Pinreles counter.",
+    "alt": "White shop counter with the navy Pepe Pinreles name, a footprint-shaped pin logo, and a circular sticker advertising a fifty percent discount for that day, excluding packs.",
+    "context": "Pepe Pinreles sells illustrated socks and clothing, with collections drawing on cities, food, football and regional celebrations. Its own store directory lists several branches in Seville and elsewhere in Andalusia, so this close view cannot identify one shop. The counter pairs an irregular, playful wordmark with a footprint shaped like a map pin. Beneath it, the oversized percentage commands attention before the smaller conditions become readable. The sticker illustrates a familiar retail hierarchy: brand, promise, urgency, then exceptions. Its wording records an offer displayed when the photograph was taken; it is not a current promotion.",
+    "visibleText": [
+      [
+        "Pepe Pinreles",
+        "Brand name"
+      ],
+      [
+        "SÓLO HOY",
+        "Today only"
+      ],
+      [
+        "50% DTO.",
+        "50% discount; DTO. abbreviates descuento"
+      ],
+      [
+        "EXCEPTO PACKS",
+        "Except packs"
+      ],
+      [
+        "PROMOCIÓN NO ACUMULABLE A OTRAS OFERTAS",
+        "Promotion cannot be combined with other offers"
+      ]
+    ],
+    "caveat": "The exact shop, promotion date and qualifying products are not established by this photograph. The discount is transcribed as historical image content, not presented as an available offer.",
+    "sources": [
+      [
+        "Pepe Pinreles — official shop and collections",
+        "https://pepepinreles.com/"
+      ],
+      [
+        "Pepe Pinreles — official store directory",
+        "https://pepepinreles.com/content/nuestras-tiendas"
+      ]
+    ],
+    "chapter": "commerce"
+  },
+  {
+    "filename": "IMG_3977.jpeg",
+    "slug": "img-3977",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-12-03",
+    "title": "An exit through a civic story",
+    "location": "Arquillo del Ayuntamiento, Seville City Hall, Seville",
+    "confidence": "High — the distinctive carved arch and municipal nativity sign match the City Hall setting.",
+    "caption": "A temporary nativity-exit sign occupies Seville City Hall's densely carved Arquillo, where civic decoration meets seasonal display.",
+    "alt": "An ornate stone arch at Seville City Hall surrounds a planted Nativity display; a red sign in the foreground reads Salida, Belén Municipal, beneath the city's NO8DO emblem.",
+    "context": "The Arquillo belongs to the historic City Hall complex and once provided access to the precinct of the adjoining Franciscan monastery. Its carved figures, shields and ornament form part of Seville's Renaissance civic architecture. The city documents a recurring municipal Nativity display here at Christmas. In this photograph, a red exit sign introduces a different scale of communication: immediate direction beside elaborate stone storytelling. Its NO8DO emblem also compresses identity into a small graphic. Seville's municipal archive explains the familiar reading as a rebus, while questioning the often-repeated medieval origin legend.",
+    "visibleText": [
+      [
+        "SALIDA",
+        "Exit"
+      ],
+      [
+        "BELÉN MUNICIPAL",
+        "Municipal Nativity display"
+      ],
+      [
+        "AYUNTAMIENTO DE SEVILLA",
+        "Seville City Council"
+      ],
+      [
+        "NO8DO",
+        "Seville's civic emblem; traditionally read as no me ha dejado, meaning it has not abandoned me"
+      ]
+    ],
+    "caveat": "The site and function of the display are well supported. The image alone does not establish the annual installation's date, makers or individual figurines. The popular Alfonso X origin story for NO8DO is treated as tradition, not verified history.",
+    "sources": [
+      [
+        "Seville City Council — History and Heritage, City Hall study",
+        "https://www.sevilla.org/patrimonium-hispalense/historia-y-patrimonio/historia-y-patrimonio-i-estudios/historia-y-patrimonio-i-estudios-vol-1-p-h-6.pdf"
+      ],
+      [
+        "Seville City Council — Christmas Nativity displays",
+        "https://www.sevilla.org/actualidad/navidad-2022/belenes"
+      ],
+      [
+        "Seville Municipal Archive — The NO8DO emblem",
+        "https://www.sevilla.org/no8do-digital/expo-no8do/el-nomadejado-el-simbolo-de-la-ciudad-de-sevilla"
+      ]
+    ],
+    "chapter": "memory"
+  },
+  {
+    "filename": "IMG_4151.jpeg",
+    "slug": "img-4151",
+    "width": 4284,
+    "height": 5712,
+    "date": "2025-12-08",
+    "title": "One prayer, many languages",
+    "location": "Basilica of the Sagrada Família, Barcelona — interior display of the Glory façade door design",
+    "confidence": "High for the basilica and Subirachs design; medium for the physical display's material and status.",
+    "caption": "An interior display presents Josep Maria Subirachs's Lord's Prayer composition, with large Catalan text surrounded by smaller inscriptions in many languages.",
+    "alt": "A dark rectangular Lord's Prayer display inside the Sagrada Família, densely covered with lettering; large Catalan words form a crosslike arrangement beneath pale geometric vaults.",
+    "context": "The composition reproduces the design of the central Eucharist door on the Sagrada Família's Glory façade, by Josep Maria Subirachs. The basilica's official guide identifies the large central prayer as Catalan, not Spanish, and explains that the daily-bread petition appears across the door in fifty languages. The letters A and G within caiguem also form the actual door's handles, referring to Antoni Gaudí's initials. Here, a framed interior display turns writing into a dense visual field: the central language supplies structure while repeated translations surround it with different scripts and rhythms.",
+    "visibleText": [
+      [
+        "Pare nostre, que esteu en el cel",
+        "Our Father, who art in heaven — Catalan"
+      ],
+      [
+        "El nostre pa de cada dia doneu-nos, Senyor, el dia d'avui",
+        "Give us today, Lord, our daily bread — Catalan"
+      ],
+      [
+        "No permeteu que caiguem en la temptació",
+        "Do not let us fall into temptation — Catalan"
+      ],
+      [
+        "Deslliureu-nos de qualsevol mal",
+        "Deliver us from all evil — Catalan"
+      ]
+    ],
+    "caveat": "This view appears to show an interior reproduction or display of the door design. It should not be labeled as a direct close-up of the installed bronze doors. Official sources verify the design, artist, languages and symbolism; the display's precise construction is unconfirmed. Transcription uses normal spacing and punctuation.",
+    "sources": [
+      [
+        "Sagrada Família — official guide to the Glory façade",
+        "https://sagradafamilia.org/documents/20142/1205283/SF_Cuaderno_08_20240404_digital_AF.pdf/1ba759a0-20b3-6b6a-5972-f53d306c7a07"
+      ],
+      [
+        "Sagrada Família — official visitor leaflet",
+        "https://cdn.clorian.com/img/clients/SagradaFamilia/plano/a_fulleto__versio__pdf_eng.pdf"
+      ]
+    ],
+    "chapter": "language"
+  }
+]
