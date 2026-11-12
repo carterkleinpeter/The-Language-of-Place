@@ -42,8 +42,12 @@
     image.height = photo.height;
     image.alt = photo.altText || "";
     recordId.textContent = `JP / ${fileLabel(photo.filename).replace(/^IMG_/i, "")}`;
-    title.textContent = fileLabel(photo.filename);
-    category.textContent = photo.categories.join(" · ");
+    title.textContent = photo.title || fileLabel(photo.filename);
+    archiveViewer.querySelector("#archive-viewer-reflection").textContent = photo.reflection || "";
+    const storyLink = archiveViewer.querySelector("#archive-story-link");
+    storyLink.href = `#${photo.storyAnchor}`;
+    storyLink.onclick = () => { archiveViewer.dataset.lastTrigger = ""; archiveViewer.close(); document.getElementById(photo.storyAnchor)?.focus({preventScroll:true}); };
+    category.textContent = photo.caption || photo.categories.join(" · ");
     description.textContent = photo.altText || "Detailed image description is still pending Carter's review.";
     statusList.replaceChildren();
 
@@ -84,9 +88,7 @@
       ["Location", photo.confirmedLocation
         ? `${photo.confirmedLocation} · ${photo.locationStatus}`
         : photo.locationStatus],
-      ["Consent", photo.consentStatus],
-      ["Rights", photo.rightsStatus],
-      ["Description", photo.altTextStatus],
+      ["Photograph", photo.credit],
     ].forEach(([term, value]) => {
       const dt = document.createElement("dt");
       const dd = document.createElement("dd");
@@ -114,7 +116,7 @@
       imageButton.className = "index-image-link";
       imageButton.type = "button";
       imageButton.dataset.photoId = photo.id;
-      imageButton.setAttribute("aria-label", `Open photograph record for ${fileLabel(photo.filename)}`);
+      imageButton.setAttribute("aria-label", `Open photograph record for ${photo.title || fileLabel(photo.filename)}`);
 
       const image = document.createElement("img");
       image.src = photo.thumbnailAsset;
@@ -134,15 +136,12 @@
       id.className = "record-id";
       id.textContent = `JP / ${fileLabel(photo.filename).replace(/^IMG_/i, "")}`;
       const heading = document.createElement("h3");
-      heading.textContent = fileLabel(photo.filename);
+      heading.textContent = photo.title || fileLabel(photo.filename);
       const category = document.createElement("p");
       category.textContent = photo.categories.join(" · ");
       const statuses = document.createElement("div");
       statuses.className = "record-statuses";
-      appendStatus(statuses, photo.consentStatus, photo.consentStatus === "CONSENT CHECK");
-      appendStatus(statuses, photo.rightsStatus, photo.rightsStatus.includes("REVIEW"));
-      appendStatus(statuses, photo.altTextStatus, photo.altTextStatus === "ALT TEXT PENDING");
-      meta.append(id, heading, category, statuses);
+      meta.append(id, heading, category);
       article.append(imageButton, meta);
       fragment.append(article);
     });

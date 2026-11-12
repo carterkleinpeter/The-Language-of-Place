@@ -4,6 +4,7 @@ import { createRoot } from "react-dom/client";
 import { MotionConfig } from "motion/react";
 import MotionLayer from "./motion-layer.jsx";
 import "./styles.css";
+import "./japan-stories.css";
 import "./legacy.js";
 
 const motionRoot = document.getElementById("motion-root");
