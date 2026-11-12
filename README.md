@@ -4,22 +4,26 @@ A Vite + React Site for Carter Kleinpeter's FMX 499 senior project. Japan (`/`) 
 
 The project contains:
 
-- an 18-photograph authored Experience with source-backed captions and an interactive Reading Lens;
-- a complete Index of 60 unique Japan photographs, deduplicated from 63 supplied JPEG files;
+- a Japan edition and Visual Index built around ten selected photographs, approved personal reflections, sourced explanations, and an interactive Reading Lens;
+- the larger original Japan web archive retained in the repository as reference, without loading it into the curated Japan edition;
 - a Spain edition with all 12 supplied photographs and one short film, four thematic chapters, an El Cronómetro Reading Lens, and three Japan–Spain comparisons;
 - researched context, visible text, English readings, uncertainty notes, and source links for every Spain photograph;
-- camera capture dates where available, visible rights and consent states, confidence labels, research caveats, and linked sources;
+- camera capture dates where available, photographer credits where known, research caveats, and linked sources;
 - reading mode, explicit Reduce Motion control, operating-system reduced-motion support, keyboard access, touch access, and responsive layouts;
 - scroll-linked Motion choreography inspired by the pacing of the user-supplied Beautiful Imperfections reference without reusing that site's content or assets.
 
 ## Structure
 
 - `index.html` — editorial structure and accessible fallback content
+- `src/japan-records.json` — editable Japan reflections, research, sources, and selected image records
+- `scripts/render-japan.mjs` — generates Japan stories and the selected-photo index
+- `public/data/japan-selected.js` — generated records loaded by the Japan page
+- `src/japan-stories.css` — curated Japan story layouts
 - `src/styles.css` — responsive design system, pinned scenes, reading mode, and reduced-motion states
 - `src/motion-layer.jsx` — Motion for React scroll choreography and interaction feedback
 - `src/legacy.js` — Reading Lens, archive viewer, filters, view switch, and preferences
 - `public/data/photo-manifest.js` — generated derivative inventory and camera dates
-- `public/data/photo-records.js` — archive groupings, image descriptions, evidence records, research, caveats, and sources
+- `public/data/photo-records.js` — historical archive research; no longer loaded by the Japan page
 - `public/assets/japan/` — normalized metadata-free web derivatives; originals remain outside this checkout
 - `scripts/build-photo-derivatives.py` — reproducible derivative and manifest builder
 - `spain.html` — Spain entry page and page metadata
