@@ -70,3 +70,7 @@
 - Added short, keyboard-accessible notes beside the drink photo markers.
 - Restored Motion entrances for Japan; removed display-mode buttons from both editions while respecting the system motion preference.
 - Checked the production build, generated content, desktop image-note interaction, keyboard activation, and research disclosure.
+
+## 2026-12-04 — remove motion
+
+- Removed Motion imports, entrances, parallax, hover animations, and animated transitions from both active editions at my request. Photo notes, research dialogs, and filters remain functional.
