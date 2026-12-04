@@ -61,3 +61,12 @@
 - Added scroll-linked hero movement, section entrances, image feedback, animated selection changes, and responsive reading/reduced-motion states.
 - Retained the existing owner-private audience and source repository.
 - Verified the production build and browser behavior at desktop, tablet, and mobile widths: archive filtering, source/translation tabs and keyboard navigation, dialog focus restoration, Reading Lens selection, storefront scrolling, comparison switching, video playback, edition navigation, and persistent reading/reduced-motion preferences.
+
+## 2026-12-04 — simpler photo stories and restored motion
+
+- Replaced third-person references in the active editions with first-person wording.
+- Simplified Japan entries to photograph, my observation, and expandable research; retained full original reflections in the source records.
+- Replaced abstract titles with descriptive titles in both editions.
+- Added short, keyboard-accessible notes beside the drink photo markers.
+- Restored Motion entrances for Japan; removed display-mode buttons from both editions while respecting the system motion preference.
+- Checked the production build, generated content, desktop image-note interaction, keyboard activation, and research disclosure.

@@ -24,3 +24,12 @@
 - Approval for broad public publication.
 
 The current Site is a researched owner-private working chapter. Its research should still receive Carter's editorial review and, before wider publication, appropriate language, consent, and rights review.
+
+## 2026-12-04 — simpler photo stories and restored motion
+
+- Replaced third-person references in the active editions with first-person wording.
+- Simplified Japan entries to photograph, my observation, and expandable research; retained full original reflections in the source records.
+- Replaced abstract titles with descriptive titles in both editions.
+- Added short, keyboard-accessible notes beside the drink photo markers.
+- Restored Motion entrances for Japan; removed display-mode buttons from both editions while respecting the system motion preference.
+- Checked the production build, generated content, desktop image-note interaction, keyboard activation, and research disclosure.

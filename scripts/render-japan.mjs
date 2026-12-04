@@ -11,29 +11,25 @@ function image(r) {
  return `<img src="/assets/japan/${r.asset}-1800.jpg" srcset="/assets/japan/${r.asset}-900.jpg ${r.smallWidth}w, /assets/japan/${r.asset}-1800.jpg ${r.width}w" sizes="(max-width: 760px) 90vw, 44vw" width="${r.width}" height="${r.height}" alt="${escape(r.alt)}" loading="lazy" decoding="async" />`;
 }
 const regions=[
- {id:'region-01',index:'01',title:'A familiar brand',x:44,y:48,form:{status:'VISIBLE FORM',text:'White Latin lettering sits inside a dark, compact block, separated from the brighter fruit imagery.'},transcript:{status:'VISIBLE TEXT',text:'Minute Maid'},translation:{status:'BRAND NAME',text:'Minute Maid is the brand name. It is not a translation of the flavor description below it.'},context:{status:'BRAND + MEMORY',text:'The familiar logo drew Carter toward an unfamiliar flavor. The product is listed in Coca-Cola Japan’s Minute Maid range; the sources are linked with this photograph.'}},
- {id:'region-02',index:'02',title:'Flavor in words and pictures',x:46,y:61,form:{status:'VISIBLE FORM',text:'Large green lettering is paired with grape and aloe illustrations, using color and pictures to reinforce the flavor.'},transcript:{status:'VISIBLE TEXT',text:'アロエ＆白ぶどう'},translation:{status:'TRANSLATION',text:'Aloe & white grape. アロエ is written in katakana; 白 means white, followed by ぶどう, grape.'},context:{status:'PRODUCT CONTEXT',text:'Coca-Cola Japan identifies the product as an aloe and white-grape drink. Carter recalls understanding some of the flavor through the images before reading all the Japanese.'}},
+ {id:'region-01',index:'01',title:'A familiar brand',x:44,y:48,form:{status:'VISIBLE FORM',text:'White Latin lettering sits inside a dark, compact block, separated from the brighter fruit imagery.'},transcript:{status:'VISIBLE TEXT',text:'Minute Maid'},translation:{status:'BRAND NAME',text:'Minute Maid is the brand name. It is not a translation of the flavor description below it.'},context:{status:'BRAND + MEMORY',text:'The familiar logo drew me toward an unfamiliar flavor. The product is listed in Coca-Cola Japan’s Minute Maid range; the sources are linked with this photograph.'}},
+ {id:'region-02',index:'02',title:'Flavor in words and pictures',x:46,y:61,form:{status:'VISIBLE FORM',text:'Large green lettering is paired with grape and aloe illustrations, using color and pictures to reinforce the flavor.'},transcript:{status:'VISIBLE TEXT',text:'アロエ＆白ぶどう'},translation:{status:'TRANSLATION',text:'Aloe & white grape. アロエ is written in katakana; 白 means white, followed by ぶどう, grape.'},context:{status:'PRODUCT CONTEXT',text:'Coca-Cola Japan identifies the product as an aloe and white-grape drink. I recall understanding some of the flavor through the images before reading all the Japanese.'}},
  {id:'region-03',index:'03',title:'The red texture callout',x:35,y:72,form:{status:'VISIBLE FORM',text:'A red circle interrupts the green-and-white palette, bringing attention to a separate product detail.'},transcript:{status:'VISIBLE TEXT',text:'ぷるぷる / アロエ / 葉肉入り'},translation:{status:'TRANSLATION',text:'Jiggly or jelly-like / aloe / contains pulp. Together the words describe the aloe texture and content.'},context:{status:'PRODUCT CONTEXT',text:'This is a product callout about aloe pulp, not an official seal or quality certification.'}}
 ];
 
-function lens() {
- return `<div class="reading-lens" aria-label="Inspect the drink label"><p class="detail-label">Inspect the label</p><div class="lens-choices">${regions.map(r=>`<button type="button" data-region="${r.id}" aria-pressed="false" aria-controls="detail-${r.id}">${escape(r.title)}</button>`).join('')}</div><div class="lens-evidence">${regions.map(r=>`<section id="detail-${r.id}" class="lens-panel" aria-labelledby="heading-${r.id}"><h4 id="heading-${r.id}" tabindex="-1">${escape(r.title)}</h4><dl>${[['form','Design'],['transcript','Text'],['translation','Meaning'],['context','Context']].map(([k,label])=>`<div><dt>${label}</dt><dd${k==='transcript'?' lang="ja"':''}>${escape(r[k].text)}</dd></div>`).join('')}</dl></section>`).join('')}</div></div>`;
-}
+const notes = [
+ {id:'region-01',x:44,y:48,title:'Minute Maid',text:'The familiar logo helped me recognize the brand.'},
+ {id:'region-02',x:46,y:61,title:'Aloe & white grape',text:'アロエ＆白ぶどう. The pictures show the flavor.'},
+ {id:'region-03',x:35,y:72,title:'Aloe pulp',text:'葉肉入り means “contains pulp.” Red makes it stand out.'}
+];
 function story(id) {
  const r=records.find(p=>p.id===id);
- // Keep the approved words intact: a short opening, with the remainder on demand.
- const sentences=r.reflection.split(/(?<=[.!?])\s+/);
- const excerpt=sentences.slice(0,2).join(' ');
- const remainder=sentences.slice(2).join(' ');
- const hotspots=r.id==='juice'?regions.map(q=>`<button class="hotspot" type="button" data-region="${q.id}" style="--x:${q.x}%;--y:${q.y}%" aria-label="Inspect ${escape(q.title)}" aria-controls="detail-${q.id}" aria-pressed="false"><span aria-hidden="true">+</span></button>`).join(''):'';
+ const hotspots=r.id==='juice'?notes.map(q=>`<div class="image-note" style="--x:${q.x}%;--y:${q.y}%"><button class="hotspot" type="button" aria-label="Inspect ${escape(q.title)}" aria-controls="note-${q.id}" aria-expanded="false"><span aria-hidden="true">+</span></button><div class="label-note" id="note-${q.id}" hidden><strong>${escape(q.title)}</strong><p>${escape(q.text)}</p></div></div>`).join(''):'';
  return `<article class="photo-story" tabindex="-1" id="photo-${r.id}" aria-labelledby="title-${r.id}">
  <figure class="story-figure"><div class="photo-surface"><a class="story-image-link" href="/assets/japan/${r.asset}-1800.jpg" target="_blank" rel="noreferrer" aria-label="Open full photograph: ${escape(r.title)}">${image(r)}</a>${hotspots}</div><figcaption><span>${escape(r.caption)}</span>${r.credit?`<span class="photo-credit">${escape(r.credit)}</span>`:''}<a class="image-hint" href="/assets/japan/${r.asset}-1800.jpg" target="_blank" rel="noreferrer">Open photograph</a></figcaption></figure>
- <div class="story-copy"><p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3><div class="personal-reflection" aria-label="Carter’s reflection">${paragraphs([excerpt])}</div><p class="design-note"><span>Design observation</span>${escape(r.visual)}</p>
- <details class="story-details" id="research-${r.id}"><summary>Story, translations &amp; sources</summary><div class="research-content">
- ${remainder?`<div class="memory-continuation"><h4>More from Carter’s reflection</h4>${paragraphs([remainder])}</div>`:''}
- ${r.id==='juice'?lens():''}
- <div class="context-explanation"><h4>What you’re looking at</h4>${paragraphs(r.context)}</div>
- <h4>${r.id==='lanterns'?'Names and event context':'Reading the language'}</h4>${translations(r)}<h4>Sources</h4>${sources(r)}<p class="research-note">${escape(r.caveat)}</p>
+ <div class="story-copy"><p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3><div class="personal-reflection" aria-label="My observation"><h4 class="observation-label">My observation</h4>${paragraphs([r.observation])}</div>
+ <details class="story-details" id="research-${r.id}"><summary>Research</summary><div class="research-content">
+ <div class="context-explanation">${paragraphs(r.context)}</div>
+ ${r.visibleText.length?`<h4>Translations</h4>${translations(r)}`:''}<h4>Sources</h4>${sources(r)}<p class="research-note">${escape(r.caveat)}</p>
  </div></details></div></article>`;
 }
 const sequence=['wood-sign','vending-machine','tokyo-tower','kanazawa','street-store','juice','book-store','stamp','family-calligraphy','lanterns'];
@@ -42,7 +38,7 @@ const indexPath=path.join(root,'index.html');
 const html=readFileSync(indexPath,'utf8');
 if(!html.includes('<!-- JAPAN STORIES START -->')) throw new Error('Japan story markers missing');
 const next=html.replace(/<!-- JAPAN STORIES START -->[\s\S]*?<!-- JAPAN STORIES END -->/,`<!-- JAPAN STORIES START -->\n${content}\n<!-- JAPAN STORIES END -->`);
-const photos=records.map((r,i)=>({id:r.id,filename:r.original,title:r.title,caption:r.caption,reflection:r.reflection,storyAnchor:`photo-${r.id}`,webAsset:`/assets/japan/${r.asset}-1800.jpg`,thumbnailAsset:`/assets/japan/${r.asset}-900.jpg`,width:r.width,height:r.height,thumbnailWidth:r.smallWidth,thumbnailHeight:r.smallHeight,altText:r.alt,indexCategory:r.category,featured:true,categories:[r.location],date:null,dateStatus:r.id==='wood-sign'?'September 2024 · Carter’s recollection':'Exact date unconfirmed',confirmedLocation:r.location,locationStatus:'See research notes',credit:r.credit||'From Carter’s selected photo collection',research:{status:'RESEARCH + FIRSTHAND REFLECTION',context:r.context.join('\n\n'),caveat:r.caveat,visibleText:r.visibleText,sources:r.sources}}));
+const photos=records.map((r,i)=>({id:r.id,filename:r.original,title:r.title,caption:r.caption,reflection:r.reflection,storyAnchor:`photo-${r.id}`,webAsset:`/assets/japan/${r.asset}-1800.jpg`,thumbnailAsset:`/assets/japan/${r.asset}-900.jpg`,width:r.width,height:r.height,thumbnailWidth:r.smallWidth,thumbnailHeight:r.smallHeight,altText:r.alt,indexCategory:r.category,featured:true,categories:[r.location],date:null,dateStatus:r.id==='wood-sign'?'September 2024 · My recollection':'Exact date unconfirmed',confirmedLocation:r.location,locationStatus:'See research notes',credit:r.credit||'From my photo collection',research:{status:'RESEARCH + FIRSTHAND REFLECTION',context:r.context.join('\n\n'),caveat:r.caveat,visibleText:r.visibleText,sources:r.sources}}));
 const js='// Generated from src/japan-records.json by scripts/render-japan.mjs.\nwindow.SIGNAL_FIELD_DATA = '+JSON.stringify({photos,regions},null,2)+';\n';
 const jsPath=path.join(root,'public/data/japan-selected.js');
 if(process.argv.includes('--check')) {

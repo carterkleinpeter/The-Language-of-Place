@@ -1,46 +1,46 @@
-// Japan's progressive enhancements. All stories and research also work without JS.
-const preference = key => { try { return localStorage.getItem(key); } catch { return null; } };
-const save = (key, value) => { try { localStorage.setItem(key, String(value)); } catch { /* Controls still work for this visit. */ } };
-const systemMotion = matchMedia('(prefers-reduced-motion: reduce)');
-const reading = document.getElementById('reading-mode-toggle');
-const motion = document.getElementById('motion-toggle');
-function setReading(value) {
-  document.body.classList.toggle('reading-mode', value);
-  reading.setAttribute('aria-pressed', String(value));
-}
-function setMotion(value) {
-  document.documentElement.classList.toggle('reduced-motion', value);
-  motion.setAttribute('aria-pressed', String(value));
-}
-setReading(preference('signal-field-reading-mode') === 'true');
-setMotion(systemMotion.matches || preference('signal-field-reduced-motion') === 'true');
-reading.addEventListener('click', () => {
-  const value = reading.getAttribute('aria-pressed') !== 'true';
-  setReading(value); save('signal-field-reading-mode', value);
-});
-motion.addEventListener('click', () => {
-  const value = motion.getAttribute('aria-pressed') !== 'true';
-  setMotion(value); save('signal-field-reduced-motion', value);
-});
-systemMotion.addEventListener('change', () => setMotion(systemMotion.matches || preference('signal-field-reduced-motion') === 'true'));
+import { animate, inView } from "motion";
 
-const juice = document.getElementById('photo-juice');
-if (juice) {
-  const panels = [...juice.querySelectorAll('.lens-panel')];
-  const choices = [...juice.querySelectorAll('[data-region]')];
-  const details = juice.querySelector('.story-details');
-  function selectRegion(id, focus = false) {
-    choices.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.region === id)));
-    panels.forEach(panel => { panel.hidden = panel.id !== `detail-${id}`; });
-    if (focus) {
-      details.open = true;
-      document.querySelector(`#detail-${id} h4`).focus();
-    }
-  }
-  choices.forEach(button => button.addEventListener('click', () => selectRegion(button.dataset.region, button.classList.contains('hotspot'))));
-  selectRegion('region-01');
-  document.body.classList.add('has-lens');
+// Respect the operating-system preference without adding display controls.
+const systemMotion = matchMedia('(prefers-reduced-motion: reduce)');
+let stopWatching;
+const animations = new Set();
+function setupMotion() {
+  stopWatching?.();
+  animations.forEach(animation => animation.stop());
+  animations.clear();
+  document.querySelectorAll('.hero-content, .story-figure, .story-copy').forEach(el => {
+    el.style.opacity = ''; el.style.transform = '';
+  });
+  if (systemMotion.matches) return;
+  stopWatching = inView('.hero-content, .story-figure, .story-copy', el => {
+    const animation = animate(el, { opacity: [0, 1], y: [22, 0] }, { duration: .65, ease: [.16, 1, .3, 1] });
+    animations.add(animation);
+  }, { amount: .12 });
 }
+setupMotion();
+systemMotion.addEventListener('change', setupMotion);
+
+const notes = [...document.querySelectorAll('.image-note')];
+function closeNotes() {
+  notes.forEach(note => {
+    note.querySelector('button').setAttribute('aria-expanded', 'false');
+    note.querySelector('.label-note').hidden = true;
+  });
+}
+notes.forEach(note => {
+  const button = note.querySelector('button');
+  const panel = note.querySelector('.label-note');
+  button.addEventListener('click', () => {
+    const opening = button.getAttribute('aria-expanded') !== 'true';
+    closeNotes();
+    if (opening) {
+      button.setAttribute('aria-expanded', 'true'); panel.hidden = false;
+      if (!systemMotion.matches) animate(panel, { opacity: [0, 1], x: [-5, 0] }, { duration: .2 });
+    }
+  });
+});
+document.addEventListener('keydown', event => { if (event.key === 'Escape') closeNotes(); });
+document.addEventListener('click', event => { if (!event.target.closest('.image-note')) closeNotes(); });
 // Preserve links shared from the previous chapter-based edition.
 const formerAnchors = {index:'photographs','field-of-signals':'photo-vending-machine','finding-order':'photo-street-store','reading-lens':'photo-juice','marks-on-material':'photo-wood-sign','between-languages':'photo-family-calligraphy',reflection:'photo-lanterns'};
 function restoreAnchor() {
