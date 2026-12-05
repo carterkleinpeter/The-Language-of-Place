@@ -24,3 +24,10 @@ body.reading-mode .photo-story{display:block;max-width:48rem;margin:auto}body.re
 .research-content{padding-top:1rem}
 
 .about.about-stacked{display:flex;flex-direction:column;align-items:center;gap:2rem;padding-block:4rem}.about-stacked>div{width:100%;max-width:48rem}.about-stacked .about-copy{margin-top:0}.about-stacked .eyebrow{margin-bottom:.8rem}
+
+/* Keep the landscape calligraphy photo balanced with its longer observation. */
+.story-balanced{column-gap:2.5rem;row-gap:1.5rem;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+.story-balanced .story-heading{grid-column:1/-1}.story-balanced .story-heading .eyebrow{margin-bottom:.6rem}
+.story-balanced .story-heading h3{font:400 clamp(2rem,3vw,3rem)/1.1 var(--serif);letter-spacing:-.025em;margin:0}
+.story-balanced .story-copy{padding-top:0}.story-balanced .personal-reflection p{font-size:1.125rem;line-height:1.55;margin-bottom:1rem}
+.story-balanced .photo-surface{width:100%}.story-balanced .story-image-link img{width:100%;max-height:none}

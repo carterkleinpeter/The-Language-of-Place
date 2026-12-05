@@ -24,9 +24,10 @@ const notes = [
 function story(id) {
  const r=records.find(p=>p.id===id);
  const hotspots=r.id==='juice'?notes.map(q=>`<div class="image-note" style="--x:${q.x}%;--y:${q.y}%"><button class="hotspot" type="button" aria-label="Inspect ${escape(q.title)}" aria-controls="note-${q.id}" aria-expanded="false"><span aria-hidden="true">+</span></button><div class="label-note" id="note-${q.id}" hidden><strong>${escape(q.title)}</strong><p>${escape(q.text)}</p></div></div>`).join(''):'';
- return `<article class="photo-story" tabindex="-1" id="photo-${r.id}" aria-labelledby="title-${r.id}">
+ return `<article class="photo-story${r.id==='family-calligraphy'?' story-balanced':''}" tabindex="-1" id="photo-${r.id}" aria-labelledby="title-${r.id}">
+ ${r.id==='family-calligraphy'?`<header class="story-heading"><p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3></header>`:''}
  <figure class="story-figure"><div class="photo-surface"><a class="story-image-link" href="/assets/japan/${r.asset}-1800.jpg" target="_blank" rel="noreferrer" aria-label="Open full photograph: ${escape(r.title)}">${image(r)}</a>${hotspots}</div><figcaption><span>${escape(r.caption)}</span>${r.credit?`<span class="photo-credit">${escape(r.credit)}</span>`:''}<a class="image-hint" href="/assets/japan/${r.asset}-1800.jpg" target="_blank" rel="noreferrer">Open photograph</a></figcaption></figure>
- <div class="story-copy"><p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3><div class="personal-reflection" aria-label="My observation"><h4 class="observation-label">My observation</h4>${paragraphs([r.observation])}</div>
+ <div class="story-copy">${r.id!=='family-calligraphy'?`<p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3>`:''}<div class="personal-reflection" aria-label="My observation"><h4 class="observation-label">My observation</h4>${paragraphs([r.observation])}</div>
  <details class="story-details" id="research-${r.id}"><summary>Research</summary><div class="research-content">
  <div class="context-explanation">${paragraphs(r.context)}</div>
  ${r.visibleText.length?`<h4>Translations</h4>${translations(r)}`:''}<h4>Sources</h4>${sources(r)}<p class="research-note">${escape(r.caveat)}</p>
