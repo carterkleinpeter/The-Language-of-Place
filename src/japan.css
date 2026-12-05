@@ -22,3 +22,5 @@ body.reading-mode .photo-story{display:block;max-width:48rem;margin:auto}body.re
 .label-note{position:absolute;left:25px;top:-18px;width:175px;padding:.65rem .75rem;background:var(--paper);color:var(--ink);box-shadow:0 3px 16px #0003;border:1px solid var(--rule);font:.85rem/1.4 var(--sans)}
 .label-note strong{display:block;font-size:.9rem}.label-note p{margin:.3rem 0 0}.photo-surface{overflow:visible}
 .research-content{padding-top:1rem}
+
+.about.about-stacked{display:flex;flex-direction:column;align-items:center;gap:2rem;padding-block:4rem}.about-stacked>div{width:100%;max-width:48rem}.about-stacked .about-copy{margin-top:0}.about-stacked .eyebrow{margin-bottom:.8rem}
