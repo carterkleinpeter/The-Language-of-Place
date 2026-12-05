@@ -74,3 +74,10 @@
 ## 2026-12-04 — remove motion
 
 - Removed Motion imports, entrances, parallax, hover animations, and animated transitions from both active editions at my request. Photo notes, research dialogs, and filters remain functional.
+
+## 2026-12-04 — shared Japan and Spain layout
+
+- Replaced Spain’s separate chapters, duplicate archive, and comparison section with a twelve-photo essay plus the original video.
+- Reused Japan’s typography, colors, spacing, image notes, and native research disclosures without animation.
+- Kept descriptions based on visible design rather than inventing first-person memories. Preserved detailed research in the source records and linked sources beside each photo.
+- Added a reproducible Spain renderer to the development and build commands.
