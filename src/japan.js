@@ -26,3 +26,5 @@ function restoreAnchor() {
 }
 restoreAnchor();
 addEventListener('hashchange', restoreAnchor);
+
+import "./site-motion.js";

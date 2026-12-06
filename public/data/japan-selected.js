@@ -74,7 +74,7 @@ window.SIGNAL_FIELD_DATA = {
       "research": {
         "status": "RESEARCH + FIRSTHAND REFLECTION",
         "context": "コインロッカー means coin lockers: paid storage for belongings. JNTO lists them as a common option at stations and tourist facilities. The machine also displays POCARI SWEAT branding.",
-        "caveat": "The exact street, capture date, and complete advertisement wording are unconfirmed. The photograph is not evidence of current locker prices.",
+        "caveat": "The exact street and complete advertisement wording are unconfirmed. The photograph is not evidence of current locker prices.",
         "visibleText": [
           [
             "コインロッカー",

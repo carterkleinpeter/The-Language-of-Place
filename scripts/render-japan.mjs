@@ -30,6 +30,7 @@ function story(id) {
  <div class="story-copy">${r.id!=='family-calligraphy'?`<p class="eyebrow">${escape(r.location)}</p><h3 id="title-${r.id}">${escape(r.title)}</h3>`:''}<div class="personal-reflection" aria-label="My observation"><h4 class="observation-label">My observation</h4>${paragraphs([r.observation])}</div>
  <details class="story-details" id="research-${r.id}"><summary>Research</summary><div class="research-content">
  <div class="context-explanation">${paragraphs(r.context)}</div>
+ <h4>Why these choices?</h4><p>${escape(r.designReason)}</p>
  ${r.visibleText.length?`<h4>Translations</h4>${translations(r)}`:''}<h4>Sources</h4>${sources(r)}<p class="research-note">${escape(r.caveat)}</p>
  </div></details></div></article>`;
 }
